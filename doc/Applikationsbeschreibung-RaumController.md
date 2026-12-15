@@ -17,6 +17,42 @@ Alles ohne zentralen Server.
 ## **Änderungshistorie**
 
 Im folgenden werden Änderungen an der Applikation erfasst, damit man nicht immer das Gesamtdokument lesen muss, um Neuerungen zu erfahren. Dabei wird primär auf Änderungen in den beteiligten Modulen hingewiesen. Detailänderungen können dann in den jeweiligen Applikationsbeschreibungen nachgelesen werden.
+
+25.10.2026: Firmware 5.6, Application 5.6:
+
+- NEU: Beim Logikmodul kann die Kanalsperre jetzt auch invertiert aktiv geschaltet werden.
+- NEU: Beim Sensormodul können jetzt auch die Sensoren SHT2x und SHT4x genutzt werden
+- NEU: Beim Sensormodul kann jetzt auch der BME688 genutzt werden.
+- NEU: Bei allen Sensoren mit Temp/Hum gibt es jetzt bei angabe eines Temperaturoffsets eine Temperaturkompensation der Luftfeuchte.
+- NEU: Fast alle Module wurden jetzt auf die neue [Kanalauswahl](https://github.com/OpenKNX/OGM-Common/blob/v1/src/Baggages/Help_de/BASE-ChannelSelect.md) umgestellt. **Unbedingt Update-Hinweise beachten!**
+
+Update-Hiweis:
+
+- Bedingt durch die neue Kanalauswahl werden **Suspendierte** Kanäle (bisherige Begriffe "deaktiviert zum testen" o.ä.) möglicherweise auf **deaktiviert** gesetzt, wodurch alle GA-Zuordnungen verloren gehen würden. Suspendierte Kanäle werden durch das Zeichen '&#x26D4;' markiert, bitte alle diese Kanäle **vor** dem Update auf 'aktiviert' stellen und nach dem Update wieder zurück stellen.
+
+
+20.06.2026: Firmware 5.5.1, Application 5.5:
+
+Hier werden nur wesentliche Neuerungen aufgelistet:
+
+- NEU: Beim Logikmodul können jetzt einzelne Kanäle gesperrt werden.
+- NEU: Beim Präsenzmelder kann der PIR-Sensor alleine verwendet werden, ohne HF-Sensor.
+- NEU: Bei der Jalousiesteuerung kann man jetzt Fassaden auswählen.
+- NEU: Als Hardware wird jetzt auch der Taster für Gira-Wippen von AB-SmartHouse unterstützt.
+- NEU: Senderatenbegrenzung beim Sensormodul verhindert ungewollte Telegrammflut
+
+Folgende Module wurden aktualisiert:
+
+- Netzwerk auf Version 0.6
+- Präsenzmelder auf Version 3.10
+- Jalousiesteuerung auf Version 0.8
+- Buzzer/Vibration auf Version 0.3
+- Zähler auf Version 0.6
+- Logiken auf Version 4.3
+- Sensoren auf Version 4.11 
+
+Die jeweiligen Detail-Änderungen der Module kann man jeweils in deren Applikationen bzw. den zugehörigen Changelogs nachlesen.
+
 26.03.2026: Firmware 5.4.0, Application 5.4:
 
 - NEU: Status LEDs in der Version 0.2 zugefügt
