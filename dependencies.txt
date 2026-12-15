@@ -21,4 +21,4 @@ f822931 v1 lib/OFM-VirtualButton https://github.com/OpenKNX/OFM-VirtualButton.gi
 d81560d v1dev-timebased lib/OGM-Common https://github.com/OpenKNX/OGM-Common
 51dc43e v1 lib/OGM-HardwareConfig https://github.com/OpenKNX/OGM-HardwareConfig
 e951371 v1dev lib/OGM-SensorDevices https://github.com/OpenKNX/OGM-SensorDevices.git
-06dbc8f v1dev-timebased lib/TPUart https://github.com/OpenKNX/TPUart
+2800a3b8fa75952515e06faa1b70f1ed96713d61 v1dev-timebased lib/TPUart https://github.com/OpenKNX/TPUart.git
