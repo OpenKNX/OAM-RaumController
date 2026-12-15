@@ -22,7 +22,7 @@
   <op:config name="%DFA_VerifyVersion%" value="0.8" />
   <op:config name="%SHC_VerifyVersion%" value="0.9" />
   <op:config name="%FCB_VerifyVersion%" value="0.10" />
-  <op:config name="%NET_VerifyVersion%" value="0.7" />
+  <op:config name="%NET_VerifyVersion%" value="0.8" />
   <op:config name="%BUZZ_VerifyVersion%" value="0.3" />
   <op:config name="%SLED_VerifyVersion%" value="0.2" />
 
