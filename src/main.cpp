@@ -1,4 +1,6 @@
+#ifndef OPENKNX_LOGIC_IGNORE
 #include "Logic.h"
+#endif
 // #include "LogicRGBOutput.h"
 #include "SmartMF.h"
 #include "Feedback.h"
@@ -81,7 +83,11 @@ void setup()
 #endif
     }
     
+#ifndef OPENKNX_LOGIC_IGNORE
     openknx.addModule(1, openknxLogic);
+#else
+    openknx.unsupportedEtsModule(ETS_ModuleId_LOG);
+#endif
 #ifdef WIREMODULE
     openknx.addModule(2, openknxWireGateway);
 #else

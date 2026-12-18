@@ -17,19 +17,29 @@ Alles ohne zentralen Server.
 ## **Änderungshistorie**
 
 Im folgenden werden Änderungen an der Applikation erfasst, damit man nicht immer das Gesamtdokument lesen muss, um Neuerungen zu erfahren. Dabei wird primär auf Änderungen in den beteiligten Modulen hingewiesen. Detailänderungen können dann in den jeweiligen Applikationsbeschreibungen nachgelesen werden.
+09.12.2026: Firmware 5.8, Application 5.8:
+
+- NEU: Durch eine eigene Ladeprozedur in der knxprod kann die ETS besser die Fähigkeiten unseres kxn-Stacks ausnutzen. Führt zu schnellerer Programmierung, sowohl beim vollständigen wie auch beim partiellen programmieren.
+
+03.12.2026: Firmware 5.7, Application 5.7:
+
+- NEU: Die TP-Kommunikation wurde ausgetauscht. Dadurch werden auch bei hoher Telegrammlast zuverlässiger die Telegramme auf dem Bus bestätigt. 
+- FIX: Bei direkten Aufrufen des Gerätes aus der Applikation heraus (z.B. Formel prüfen im Logikmodul oder Stichprobe holen im Präsenzmelder) konnte es mit alten Linienkopplern oder Routern zu Datenfehlern kommen.
+
 
 25.10.2026: Firmware 5.6, Application 5.6:
 
 - NEU: Beim Logikmodul kann die Kanalsperre jetzt auch invertiert aktiv geschaltet werden.
+- NEU: Beim Logikmodul wurde der Parser für die Benutzerformeln aktualisiert. Dieser ist jetzt schneller. **Unbedingt Update-Hinweise beachten!**
 - NEU: Beim Sensormodul können jetzt auch die Sensoren SHT2x und SHT4x genutzt werden
 - NEU: Beim Sensormodul kann jetzt auch der BME688 genutzt werden.
 - NEU: Bei allen Sensoren mit Temp/Hum gibt es jetzt bei angabe eines Temperaturoffsets eine Temperaturkompensation der Luftfeuchte.
 - NEU: Fast alle Module wurden jetzt auf die neue [Kanalauswahl](https://github.com/OpenKNX/OGM-Common/blob/v1/src/Baggages/Help_de/BASE-ChannelSelect.md) umgestellt. **Unbedingt Update-Hinweise beachten!**
 
-Update-Hiweis:
+Update-Hiweise:
 
-- Bedingt durch die neue Kanalauswahl werden **Suspendierte** Kanäle (bisherige Begriffe "deaktiviert zum testen" o.ä.) möglicherweise auf **deaktiviert** gesetzt, wodurch alle GA-Zuordnungen verloren gehen würden. Suspendierte Kanäle werden durch das Zeichen '&#x26D4;' markiert, bitte alle diese Kanäle **vor** dem Update auf 'aktiviert' stellen und nach dem Update wieder zurück stellen.
-
+> Bedingt durch die neue Kanalauswahl werden **Suspendierte** Kanäle (bisherige Begriffe "deaktiviert zum testen" o.ä.) möglicherweise auf **deaktiviert** gesetzt, wodurch alle GA-Zuordnungen verloren gehen würden, was ein Update verhindert und die ETS bricht mitten im Update ab. Suspendierte Kanäle werden durch das Zeichen '&#x26D4;' markiert, unbedingt alle diese Kanäle **vor** dem Update auf 'aktiviert' stellen und nach dem Update wieder zurück stellen. Das gilt für alle Versionen <= 5.5.1.
+> Der neue Benutzerformeln-Parser im Logikmodul könnte bei Formeln mit ungeklammerten && bzw. || Operatoren zu anderen Ergebnissen führen, da jetzt && stärker bindet als ||. Formeln, die && bzw. || enthalten, sollten nochmal überprüft werden.
 
 20.06.2026: Firmware 5.5.1, Application 5.5:
 

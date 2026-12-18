@@ -5,8 +5,8 @@
   <op:minOpenKNXproducerVersion value="4.3.8" />
 
 
-  <op:config name="%ROOM_ApplicationVersion_Dev%" value="6.3.0" />
-  <op:config name="%ROOM_ApplicationVersion%" value="5.6.0" />
+  <op:config name="%ROOM_ApplicationVersion_Dev%" value="6.11.0" />
+  <op:config name="%ROOM_ApplicationVersion%" value="5.8.0" />
   
   
   <op:config name="%UCT_VerifyVersion%" value="0.5" />
@@ -38,6 +38,10 @@
   <op:config name="%BUZZ_BuzzerFreqMax%" value="6000" />    
   <op:config name="%BUZZ_BuzzerDurationInt%" value="1" />   
 
+  <op:config name="%BASE_ShowDeviceDependentLedSelector%" value="1" />
+  <op:config name="%NET_ServiceMQTT%" value="1" />
+  <op:config name="%NET_ServiceHTTP%" value="1" />
+  
   <op:config name="%LOG_NumChannels%" value="99" />
 
   <op:config name="%ADC_NumChannelsDefault%" value="2" />
