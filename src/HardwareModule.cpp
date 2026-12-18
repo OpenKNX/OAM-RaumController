@@ -35,7 +35,7 @@ void HardwareModule::loop()
         if (status != _gpio[i].status)
         {
             if (status) {
-                openknxFeedback.setBuzzer(true);
+                openknxFeedback.setBuzzer(true, 0UL);
                 openknxFeedback.setVibration(true);
             } 
             _gpio[i].status = status;

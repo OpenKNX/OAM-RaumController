@@ -6,9 +6,9 @@
   <op:config name="%WIRE_BusMasterCount%" value="1" />
   
   <op:config href="RaumController.conf.xml" />
-  
+    
   <op:nowarn id="1" regex="ROOM_ApplicationVersion" />
-  
+
   <op:ETS OpenKnxId="0xA0"
     ApplicationNumber="0x11"
     ApplicationVersion="%ROOM_ApplicationVersion_Dev%"

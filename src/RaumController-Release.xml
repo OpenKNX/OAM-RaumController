@@ -128,14 +128,14 @@
 
   <!-- 
   1 KO / Channel
-  => 4*1=4 KOs
-  => [1330,1334[
+  => 4*4=16 KOs (max 20 reserved)
+  => [1360,1380[
   -->
   <op:define prefix="ADC"
     share="../lib/OFM-ADCInput/src/ADCInputChannel.share.xml"
     template="../lib/OFM-ADCInput/src/ADCInputChannel.templ.xml"
     NumChannels="4"
-    KoOffset="1330"
+    KoOffset="1360"
     ModuleType="25">
     <op:verify File="../lib/OFM-ADCInput/library.json" ModuleVersion="%ADC_VerifyVersion%" />
   </op:define>
